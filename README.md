@@ -1,5 +1,10 @@
 # Leftweeks — Your Life in Weeks
 
+[![PyPI](https://img.shields.io/pypi/v/leftweeks?label=PyPI)](https://pypi.org/project/leftweeks/)
+[![Deploy](https://github.com/partrita/leftweeks/actions/workflows/deploy.yml/badge.svg)](https://github.com/partrita/leftweeks/actions/workflows/deploy.yml)
+[![License](https://img.shields.io/github/license/partrita/leftweeks.svg)](https://github.com/partrita/leftweeks/blob/main/LICENSE)
+[![Live demo](https://img.shields.io/badge/live%20demo-visit-2ea44f)](https://partrita.github.io/leftweeks/)
+
 인터랙티브 주차별 인생 그래프 웹 애플리케이션입니다. 모든 데이터는 서버 없이 브라우저 로컬에서만 처리됩니다.
 
 - **Live Demo (GitHub Pages):** https://partrita.github.io/leftweeks/
